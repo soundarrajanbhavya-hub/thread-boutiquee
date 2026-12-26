@@ -1,1 +1,831 @@
-file:///C:/Users/HP/OneDrive/Desktop/index.html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>Thread Boutiquee | Handmade Accessories</title>
+<link rel="icon" href="favicon.png.jpeg">  <style>
+    body {
+      background: #fff1f5;
+      color: #75485a;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    h1 { font-size: 42px; }
+    * {
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  section {
+    width: 100%;
+  }
+
+  input, select {
+    max-width: 100%;
+    padding: 10px;
+  }
+}
+nav a {
+  color: #75485a;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+nav a:hover {
+  background-color: #f5d6e0;
+  color: #75485a;
+}
+img:not([alt="Thread Boutiquee logo"]) {
+  border-radius: 12px;
+}
+img:not([alt="Thread Boutiquee logo"]) {
+  transition: transform 0.3s ease;
+}
+
+img:not([alt="Thread Boutiquee logo"]):hover {
+  transform: scale(1.05);
+}
+@media (max-width: 600px) {
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  nav a {
+    padding: 6px 10px;
+  }
+}
+/* Logo shadow */
+img[alt="Thread Boutiquee logo"] {
+  box-shadow: 0 4px 12px rgba(117, 72, 90, 0.25);
+}
+
+/* Product card shadow */
+#shop + div > div {
+  box-shadow: 0 4px 12px rgba(117, 72, 90, 0.15);
+  border-radius: 15px;
+}
+
+/* Product names */
+#shop + div h3 {
+  color: #75485a;
+  font-size: 20px;
+}
+/* 1. Smooth scrolling when clicking menu links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 2. Highlight links when using the keyboard */
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #b76e86;
+  outline-offset: 3px;
+}
+
+/* 3. Make product cards fit small phones */
+@media (max-width: 400px) {
+  #shop + div > div {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+/* 1. Shop heading background */
+#shop {
+  background: #fce4ec;
+  padding: 14px;
+  border-radius: 12px;
+}
+
+/* 2. Space between product cards */
+#shop + div {
+  gap: 20px !important;
+  padding: 12px;
+}
+
+/* 3. Button hover effect */
+button {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #f5d6e0;
+}
+.back-to-shop {
+  display: inline-block;
+  background: #75485a;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  margin: 15px 0;
+}
+
+.back-to-shop:hover {
+  background: #a65e78;
+}
+[data-name] {
+  transition: transform 0.2s ease;
+}
+
+[data-name]:hover {
+  transform: translateY(-5px);
+}@media (max-width: 600px) {
+  [data-name] {
+    box-sizing: border-box;
+    max-width: 90%;
+  }
+
+  [data-name] img {
+    height: auto;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+#productSearch:focus {
+  outline: 2px solid #a65d78;
+  outline-offset: 2px;
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+}
+section {
+  scroll-margin-top: 20px;
+}
+[data-name] img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+[data-name] img {
+  transition: transform 0.3s ease;
+}
+
+[data-name] img:hover {
+  transform: scale(1.04);
+}
+body {
+  line-height: 1.5;
+}
+a[href*="wa.me"] {
+  transition: background-color 0.3s ease;
+}
+
+a[href*="wa.me"]:hover {
+  background-color: #87445f !important;
+}
+  </style>
+
+</head>
+<body id="top">
+  <nav style="background: white; padding: 15px;
+            border-radius: 15px; margin-bottom: 25px;
+            display: flex; flex-wrap: wrap;
+            justify-content: center; gap: 15px;">
+
+  <a href="#shop">Shop</a>
+  <a href="#about">About Us</a>
+  <a href="#gift">Gift Finder</a>
+  <a href="#contact">Contact</a>
+<a href="#how-to-order">How to Order</a>
+<a href="#faq">FAQs</a>
+<a href="#bag">🛍️ Shopping Bag</a>
+</nav>
+<a href="#top">
+  <img src="favicon.png.jpeg" alt="Thread Boutiquee logo"
+       style="width: 120px; height: 120px;
+              object-fit: cover;
+              border-radius: 50%;
+              border: 3px solid #b76e86;">
+</a>
+<h1>Thread Boutiquee</h1>
+<p style="color: #a65d78; font-size: 18px; margin: 5px 0;">
+  Handmade Accessories
+</p>
+<p>Handmade with Love, Made to Feel Special.</p>
+<div style="display: flex; flex-wrap: wrap;
+            justify-content: center; gap: 15px;">
+
+  <button type="button"
+          onclick="filterCategory('Thread Bangles')"
+          style="background: white; padding: 25px;
+                 border: none; border-radius: 15px;
+                 color: #75485a;">
+    Thread Bangles
+  </button>
+
+  <button type="button"
+          onclick="filterCategory('Bracelets')"
+          style="background: white; padding: 25px;
+                 border: none; border-radius: 15px;
+                 color: #75485a;">
+    Bracelets
+  </button>
+
+  <div style="background: white; padding: 25px;
+              border-radius: 15px;">
+    Earrings<br>
+    <small style="color: #a65d78;">Coming Soon</small>
+  </div>
+
+  <div style="background: white; padding: 25px;
+              border-radius: 15px;">
+    Resin Keychains<br>
+    <small style="color: #a65d78;">Coming Soon</small>
+  </div>
+
+</div>
+<button type="button"
+        onclick="filterCategory('All')"
+        style="background: #b76e86;
+               color: white;
+               padding: 10px 20px;
+               border: none;
+               border-radius: 20px;
+               cursor: pointer;">
+  Show All Products
+</button>
+<h2 id="shop">Featured Products</h2>
+  <p style="color: #a65d78; font-size: 15px;">
+  Explore our handmade accessories and order on WhatsApp.
+</p>    
+<label for="productSearch" style="display: block; color: #75485a; font-weight: bold;">
+  Search our products
+</label>        
+<input type="search" id="productSearch"
+       placeholder="Search products..."
+       style="padding: 12px 18px;
+              border: 1px solid #b76e86;
+              border-radius: 20px;
+              margin: 10px;
+              width: 280px;
+              max-width: 80%;
+              background: #fff1f5;
+              color: #75485a;
+              font-size: 16px;">
+      <button type="button" id="clearSearch"
+       onclick="filterCategory('All')"
+        style="background: #a65d78; color: white;
+               border: none; padding: 10px 16px;
+               border-radius: 20px; cursor: pointer;">
+  Clear Search
+</button>
+
+<p style="color: #75485a; font-size: 14px;">
+  2 products available
+</p>
+<p id="noProducts" hidden
+   style="color: #75485a; font-size: 15px;">
+  No products found. Try another name or click Clear Search.
+</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; max-width: 600px; margin: 0 auto;">
+<div id="featuredCard" data-name="Thread Bangles"
+     style="background: white;
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 220px;
+            margin: 20px auto;
+            box-shadow: 0 4px 12px rgba(117,72,90,0.15);">
+  <img src="images/BD850_zoom.png" alt="Thread bangles"
+       style="width: 100%; border-radius: 12px;">
+  <h3>Thread Bangles</h3>
+  <button type="button"
+        onclick="addToBag('Thread Bangles', 199)"
+        style="background: #a65d78; color: white;
+               border: none; padding: 10px 16px;
+               border-radius: 20px; cursor: pointer;">
+  Add to Bag
+</button>
+ <p>₹199</p>
+<p style="color: #397a50; font-size: 14px; font-weight: bold;">
+  ● In Stock
+</p>
+  <a href="https://wa.me/917871034978?text=Hi%20Thread%20Boutiquee%2C%20I%20want%20to%20order%20the%20Thread%20Bangles."
+   target="_blank"
+   rel="noopener noreferrer"
+   style="display: inline-block; background: #a65d78;
+          color: white; padding: 10px 18px;
+          border-radius: 20px; text-decoration: none;">
+  Order on WhatsApp
+</a>
+</div>
+<div data-name="Bracelets"
+     style="background: white;
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 220px;
+            margin: 20px auto;
+            box-shadow: 0 4px 12px rgba(117,72,90,0.15);">
+<img src="images/Braceletpng.webp"
+     alt="Handmade bracelet"
+     style="width: 100%; border-radius: 12px;">
+  <h3>Bracelets</h3>
+  <button type="button"
+        onclick="addToBag('Bracelets', 149)"
+        style="background: #a65d78; color: white;
+               border: none; padding: 10px 16px;
+               border-radius: 20px;">
+  Add to Bag
+</button>
+  <p>₹149</p>
+<p style="color: #397a50; font-size: 14px; font-weight: bold;">
+  ● In Stock
+</p>
+
+  <a href="https://wa.me/917871034978?text=Hi%20Thread%20Boutiquee%2C%20I%20want%20to%20order%20a%20bracelet."
+     target="_blank"
+     rel="noopener noreferrer"
+     style="display: inline-block;
+            background: #a65d78;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 20px;
+            text-decoration: none;">
+    Order on WhatsApp
+  </a>
+</div>
+</div>
+<section style="background: white; padding: 25px;
+border-radius: 20px; max-width: 350px; margin: 30px auto;">
+
+<h2 id="about">About Us</h2>
+  <p style="line-height: 1.6;">
+    Thread Boutiquee creates handmade jewellery,
+    accessories and personalised gifts with love.
+    From thread bangles to resin keepsakes,
+    we make every piece feel special.
+  </p>
+
+</section>
+<section style="background: white; padding: 25px;
+border-radius: 20px; max-width: 350px; margin: 30px auto;">
+
+<h2 id="gift">🎁 Gift Finder</h2>  <p>Find a handmade gift within your budget!</p>
+
+  <input type="number" id="budget"
+         placeholder="Enter budget in ₹">
+
+  <br><br>
+
+  <select id="occasion">
+    <option>Birthday</option>
+    <option>Anniversary</option>
+    <option>Friendship</option>
+    <option>Just because</option>
+  </select>
+
+  <br><br>
+
+  <button onclick="findGift()"
+          style="background: #a65d78; color: white;
+          padding: 10px 20px; border: none;
+          border-radius: 15px; cursor: pointer;">
+    Find My Gift
+  </button>
+
+  <p id="giftResult"></p>
+</section>
+<details>
+  <summary style="cursor: pointer; font-weight: bold;">
+    Manage Stock
+  </summary>
+<section style="background: white; padding: 25px;
+border-radius: 20px; max-width: 350px; margin: 30px auto;">
+
+  <h2>📦 Stock Management</h2>
+
+  <select id="stockProduct" onchange="showStock()">
+    <option value="0">Thread Bangle</option>
+    <option value="1">Bracelet</option>
+    <option value="2">Resin Keychain</option>
+  </select>
+
+  <br><br>
+
+  <input type="number" id="stockQty"
+         min="0" placeholder="Enter quantity">
+
+  <br><br>
+
+  <button onclick="updateStock()"
+          style="background: #a65d78; color: white;
+          padding: 10px 20px; border: none;
+          border-radius: 15px; cursor: pointer;">
+    Update Stock
+  </button>
+
+  <p id="stockMessage"></p>
+  <h3>Stock Overview</h3>
+<div id="stockList"></div>
+<button onclick="resetStock()"
+        style="background: #a65d78; color: white;
+               padding: 10px 20px; border: none;
+               border-radius: 15px; cursor: pointer;">
+  Reset All Stock
+</button>
+</section>
+</details>
+<section style="background: white; padding: 25px;
+border-radius: 20px; max-width: 350px; margin: 30px auto;">
+<section style="background: #fff1f5;
+                padding: 25px;
+                border-radius: 18px;
+                margin: 25px auto;
+                max-width: 650px;
+                color: #75485a;">
+<section style="background: #fff1f5;
+                padding: 25px;
+                border-radius: 18px;
+                margin: 25px auto;
+                max-width: 650px;
+                color: #75485a;">
+
+  <h2 id="faq">Frequently Asked Questions</h2>
+
+  <details style="padding: 12px; text-align: left;">
+    <summary style="cursor: pointer; font-weight: bold;">
+      Do you take customized orders?
+    </summary>
+    <p>Yes! Message us on WhatsApp to discuss your design.</p>
+  </details>
+
+  <details style="padding: 12px; text-align: left;">
+    <summary style="cursor: pointer; font-weight: bold;">
+      How can I place an order?
+    </summary>
+    <p>Click the WhatsApp order button on your favourite product.</p>
+  </details>
+
+</section>
+  <h2 id="how-to-order">How to Order</h2>
+
+  <p>1. Choose your favourite product.</p>
+  <p>2. Click the WhatsApp order button.</p>
+  <p>3. Send your product details.</p>
+  <p>4. Confirm your order with us.</p>
+
+  <p style="font-weight: bold;">
+    Handmade with Love, Made to Feel Special.
+  </p>
+
+</section>
+  <h2 id="contact">Contact Us</h2>
+  <p>Have a question or want a personalised gift?</p>
+
+  <a href="https://wa.me/917871034978"
+     target="_blank" rel="noopener noreferrer"
+     style="display: inline-block; background: #a65d78;
+            color: white; padding: 12px 20px;
+            border-radius: 20px; text-decoration: none;">
+    Chat on WhatsApp
+  </a>
+
+  <p>
+    <a href="https://www.instagram.com/thread_boutiquee/"
+       target="_blank" rel="noopener noreferrer"
+       style="color: #a65d78;">
+      Follow us on Instagram
+    </a>
+  </p>
+
+</section>
+<section style="background: white; color: #75485a;
+                padding: 20px; border-radius: 18px;
+                max-width: 500px; margin: 25px auto;">
+  <h2 id="bag">My Shopping Bag</h2>
+  <ul id="bagItems" style="list-style: none; padding: 0;">
+    <li>Your bag is empty.</li>
+  </ul>
+  <p><strong>Total: ₹<span id="bagTotal">0</span></strong></p>
+<button type="button" onclick="orderBag()"
+        style="background: #a65d78; color: white;
+               border: none; padding: 12px 20px;
+               border-radius: 20px;">
+  Order Bag on WhatsApp
+</button>
+</section>
+<script>
+  let bag = JSON.parse(localStorage.getItem("bag")) || [];
+function orderBag() {
+  if (bag.length === 0) {
+    alert("Please add a product first.");
+    return;
+  }
+
+  const items = bag.map(item =>
+    item.name + " - ₹" + item.price
+  ).join("\n");
+
+  const total = bag.reduce((sum, item) => sum + item.price, 0);
+  const message = "Hi Thread Boutiquee! I want to order:\n" +
+                  items + "\nTotal: ₹" + total;
+
+  window.open("https://wa.me/917871034978?text=" +
+              encodeURIComponent(message), "_blank");
+}
+function addToBag(name, price) {
+  bag.push({name, price});
+  showBag();
+  alert(name + " added to your bag!");
+}
+
+function showBag() {
+  localStorage.setItem("bag", JSON.stringify(bag));
+  const list = document.getElementById("bagItems");
+  list.innerHTML = "";
+  let total = 0;
+
+  if (bag.length === 0) {
+    list.innerHTML = "<li>Your bag is empty.</li>";
+  }
+
+  bag.forEach(function(item, index) {
+    const li = document.createElement("li");
+    li.textContent = item.name + " - ₹" + item.price + " ";
+
+    const button = document.createElement("button");
+    button.textContent = "Remove";
+    button.onclick = function() {
+      bag.splice(index, 1);
+      showBag();
+    };
+
+    li.appendChild(button);
+    list.appendChild(li);
+    total += item.price;
+  });
+
+  document.getElementById("bagTotal").textContent = total;
+}
+function filterCategory(category) {
+  document.getElementById("productSearch").value = "";
+  document.getElementById("noProducts").hidden = true;
+
+  const cards = document.querySelectorAll("[data-name]");
+
+  cards.forEach(function(card) {
+    if (category === "All" || card.dataset.name === category) {
+      card.style.removeProperty("display");
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
+const gifts = [
+  {
+    name: "Thread Bangle",
+    price: 199,
+    image: "images/BD850_zoom.png",
+    occasions: ["Birthday", "Anniversary"],
+    stock: 5
+  },
+  {
+    name: "Bracelet",
+    price: 149,
+    occasions: ["Birthday", "Friendship"],
+    stock: 3
+  },
+  {
+    name: "Resin Keychain",
+    price: 99,
+    image: "images/keychain.png",
+    occasions: ["Friendship", "Just because"],
+    stock: 0
+  }
+];const savedStock = JSON.parse(
+  localStorage.getItem("threadStock") || "null"
+);
+
+if (Array.isArray(savedStock) &&
+    savedStock.length === gifts.length) {
+  gifts.forEach((gift, i) => {
+    gift.stock = savedStock[i];
+  });
+}
+
+function findGift() {
+  const budget = Number(
+    document.getElementById("budget").value
+  );
+  const occasion =
+    document.getElementById("occasion").value;
+  const result = document.getElementById("giftResult");
+
+  if (!Number.isFinite(budget) || budget <= 0) {
+    result.textContent = "Please enter a valid budget.";
+    return;
+  }
+
+  const matches = gifts.filter(gift =>
+    gift.price <= budget &&
+    gift.occasions.includes(occasion) &&
+    gift.stock > 0
+  );
+
+ result.innerHTML = matches.length
+  ? matches.map(gift => {
+      const message = encodeURIComponent(
+        "Hi Thread Boutiquee! I want to order " + gift.name
+      );
+
+      return `
+        <span style="display: block; background: #fff1f5;
+                     border: 1px solid #e6b7c9;
+                     border-radius: 18px; padding: 15px;
+                     margin: 15px 0;">
+
+          ${gift.image ? `
+            <img src="${gift.image}" alt="${gift.name}"
+                 style="width: 100%; max-width: 280px;
+                        height: auto; border-radius: 12px;
+                        display: block; margin: 0 auto 10px;">
+          ` : ""}
+
+          <strong>${gift.name}</strong><br>
+          ₹${gift.price}<br>
+${gift.stock <= 2
+  ? `<span style="color: #b33b60;">Only ${gift.stock} left!</span>`
+  : `In stock: ${gift.stock}`
+}<br><br>
+          <a href="https://wa.me/917871034978?text=${message}"
+             target="_blank" rel="noopener noreferrer"
+             style="display: inline-block; background: #a65d78;
+                    color: white; padding: 10px 16px;
+                    border-radius: 20px; text-decoration: none;">
+            Order on WhatsApp
+          </a>
+        </span>
+      `;
+    }).join("")
+  : "No matching gifts available.";
+}function resetStock() {
+  if (!confirm("Set all product stock to zero?")) {
+    return;
+  }
+
+  gifts.forEach(gift => gift.stock = 0);
+
+  localStorage.setItem(
+    "threadStock",
+    JSON.stringify(gifts.map(gift => gift.stock))
+  );
+
+  showStock();
+  showAllStock();
+  document.getElementById("giftResult").textContent = "";
+}
+function showAllStock() {
+  const list = document.getElementById("stockList");
+  const total = gifts.reduce(
+    (sum, gift) => sum + gift.stock, 0
+  );
+
+  list.innerHTML = gifts.map(gift => {
+    const color = gift.stock === 0 ? "red"
+      : gift.stock <= 2 ? "#b33b60" : "green";
+
+    const status = gift.stock === 0 ? "Out of stock"
+      : gift.stock <= 2 ? "Low stock" : "In stock";
+
+    return `
+      <div style="background: #fff1f5;
+                  border: 1px solid #e6b7c9;
+                  border-radius: 12px;
+                  padding: 12px;
+                  margin: 10px 0;">
+        <strong>${gift.name}</strong><br>
+        <span style="color: ${color};">
+          ${gift.stock} available — ${status}
+        </span>
+      </div>
+    `;
+  }).join("") + `<strong>Total Stock: ${total}</strong>`;
+}
+function showStock() {
+  const index = Number(
+    document.getElementById("stockProduct").value
+  );
+  const stock = gifts[index].stock;
+  const message = document.getElementById("stockMessage");
+
+  document.getElementById("stockQty").value = stock;
+
+  let status = "In stock";
+
+  if (stock === 0) {
+    status = "Out of stock";
+  } else if (stock <= 2) {
+    status = "Low stock — time to restock";
+  }
+
+  message.textContent = `Current stock: ${stock} | ${status}`;
+  message.style.color = stock <= 2 ? "red" : "green";
+}
+function updateStock() {
+  const index = Number(
+    document.getElementById("stockProduct").value
+  );
+  const qty = document.getElementById("stockQty").value;
+  const message = document.getElementById("stockMessage");
+
+  if (qty === "" || !Number.isInteger(Number(qty)) ||
+      Number(qty) < 0) {
+    message.textContent = "Enter a whole number, 0 or more.";
+    return;
+    
+  }
+
+  gifts[index].stock = Number(qty);
+  localStorage.setItem(
+  "threadStock",
+  JSON.stringify(gifts.map(gift => gift.stock))
+);
+  message.textContent =
+    gifts[index].name + " stock updated to " + qty;
+
+  document.getElementById("giftResult").textContent = "";
+  showStock();
+  showAllStock();
+}
+showStock();
+showAllStock();
+document.getElementById("productSearch").addEventListener("input", function () {
+  const query = this.value.trim().toLowerCase();
+  let found = false;
+
+  document.querySelectorAll("[data-name]").forEach(function (card) {
+    const name = card.dataset.name.toLowerCase();
+   const matches = query.split(/\s+/).every(word => name.includes(word));
+
+    card.style.display = matches ? "" : "none";
+
+    if (matches) found = true;
+  });
+
+  document.getElementById("noProducts").hidden = found;
+});
+showBag();
+</script>
+<a class="back-to-shop" href="#shop">↑ Back to Shop</a>
+<footer style="background: #a65d78; color: white;
+               padding: 20px; border-radius: 15px;
+               max-width: 500px; margin: 30px auto 0;">
+  <strong>Thread Boutiquee</strong>
+  <p>Handmade with Love, Made to Feel Special.</p>
+  <small>© 2026 Thread Boutiquee</small>
+  <a href="#" style="color: #65263e; text-decoration: underline; font-weight: bold;">
+  Back to Top ↑
+</a>
+<p>
+  <a href="https://wa.me/917871034978?text=Hi%20Thread%20Boutiquee!"
+     target="_blank"
+     rel="noopener noreferrer"
+     style="background: #a65d78; color: white;
+            padding: 10px 18px; border-radius: 20px;
+            text-decoration: none; display: inline-block;">
+    Contact on WhatsApp
+  </a>
+</p>
+</footer>
+<a href="https://wa.me/917871034978"
+   target="_blank"
+   rel="noopener noreferrer"
+   style="position: fixed; bottom: 20px; right: 20px;
+          background: #a65d78; color: white;
+          padding: 12px 18px; border-radius: 30px;
+          text-decoration: none; font-weight: bold;
+          box-shadow: 0 3px 10px #0003; z-index: 1000;">
+  WhatsApp Us
+</a>
+<a href="https://wa.me/917871034978?text=Hi%20Thread%20Boutiquee!%20I%20would%20like%20to%20order."
+   target="_blank"
+   rel="noopener noreferrer"
+   style="position: fixed; bottom: 20px; right: 20px;
+          background: #25d366; color: white;
+          padding: 12px 20px; border-radius: 30px;
+          text-decoration: none; font-weight: bold;
+          box-shadow: 0 4px 10px #0002; z-index: 1000;">
+  Order on WhatsApp
+</a>
+</body>
+</html>
